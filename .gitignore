@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime / scratch — never commit
+uploads/
+extracted/
+reports/
+cve_cache.db
+*.cdx.json
+*.spdx.json
+testip.txt
+
+# Raw screenshot dumps — only curated graph.png / paths.png belong in the repo
+docs/screenshots/Screenshot*.png
+
+# Not part of this repo
+snapshots/
+homelab-audit/
+
+# Kerberos tickets / credentials — never commit
+*.ccache
+krb5cc_*
+*.keytab
+.env

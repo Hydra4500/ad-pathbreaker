@@ -1,0 +1,14 @@
+flask
+python-nmap
+requests
+aiohttp
+ldap3
+werkzeug
+
+# Optional (live LDAP raw-ACL parsing, M2). Installs cleanly on Kali; Windows
+# Defender may block its example scripts. Membership/SPN edges work without it.
+# impacket
+
+# Optional (Kerberos/GSSAPI LDAP bind, for NTLM-disabled DCs). Only needed when
+# you tick "Use Kerberos/GSSAPI". On Kali: apt install python3-gssapi.
+# ldap3[kerberos]
