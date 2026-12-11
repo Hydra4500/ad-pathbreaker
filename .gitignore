@@ -25,3 +25,6 @@ homelab-audit/
 krb5cc_*
 *.keytab
 .env
+
+# Windows shortcut files that can land in the folder
+*.lnk
